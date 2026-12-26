@@ -57,4 +57,9 @@ function setRating(n){rating=n;[...stars.children].forEach((b,i)=>b.classList.to
 function sendReview(){const name=document.getElementById('reviewName').value.trim(),review=document.getElementById('reviewText').value.trim();if(!rating||!name||!review){alert('Lengkapi rating, nama, dan ulasan.');return;}const msg=`Ulasan SKUYBLOX%0ANama: ${encodeURIComponent(name)}%0ARating: ${rating}/5%0AUlasan: ${encodeURIComponent(review)}`;location.href=`https://wa.me/${ADMIN}?text=${msg}`;}
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+<section style="background:#101c35;color:white;padding:20px;border-radius:12px;margin:20px;text-align:center">
+  <h2>PEMBAYARAN DANA</h2>
+  <p>Nomor DANA: <b>085835784209</b></p>
+  <p>Nama Penerima: <b>FAZLI</b></p>
+</section>
 </body></html>
